@@ -1,0 +1,171 @@
+{
+  "title": "VOIDSLING VII",
+  "entry": "main.ts",
+  "score": 29870,
+  "wave": 3,
+  "waveName": "THE KING",
+  "pitch": "Pilot the comet EMBER through a drowned star system: slingshot around glowing jellyfish planets, eat the shards, and drop a GRAVITY WELL that harvests for you — and can swallow you too.",
+  "coverRule": "SLINGSHOT THE PLANETS — THE CLOSER, THE FASTER. EAT THE SHARDS. DON'T TOUCH THE DARK.",
+  "controls": "Arrows/WASD steer · [B] BURST (10 shards) · [O] ORBIT LOCK (5 shards) · [G] GRAVITY WELL (1 charge + 5 shards) · [R] instant restart",
+  "mechanics": [
+    "Slingshot: the closer the pass, the faster the comet and the higher the multiplier (to x16); touching a planet is death.",
+    "Gravity well: [G] drops a well (1 charge + 5 shards, 6s) that pulls shards and rocks in — rocks crushed for +200 each — but it also pulls the comet; touching its core is SWALLOWED.",
+    "Shards: score + hull repair. Burst: 10 shards clears rocks in radius. Orbit lock: 5 shards harvests next wave.",
+    "Boss THE VOID KING: PULL -> SPIN -> DEVOUR, 12-rock volley. Solar flares: 2 incoming, 8s countdown."
+  ],
+  "waves": [
+    "DRIFT",
+    "SHOWER",
+    "THE KING",
+    "CROSSWIND",
+    "ROCK STORM",
+    "FLARE RUN",
+    "STARFALL",
+    "THE KING RETURNS",
+    "DAWN"
+  ],
+  "saveState": {
+    "wave": 3,
+    "waveName": "THE KING",
+    "score": 29870,
+    "best": 32540,
+    "runs": 38,
+    "lives": 4,
+    "shards": 29,
+    "hull": 74,
+    "wellCharges": 2,
+    "wellMax": 3,
+    "multiplier": 12,
+    "bossHp": 2,
+    "bossHpMax": 5,
+    "timerText": "0:44"
+  },
+  "scoreBreakdown": [
+    {
+      "label": "SLINGSHOT CHAIN",
+      "value": 10400
+    },
+    {
+      "label": "STAR SHARDS",
+      "value": 6900
+    },
+    {
+      "label": "WELL CRUSHES",
+      "value": 4800
+    },
+    {
+      "label": "WAVE CLEARS",
+      "value": 3100
+    },
+    {
+      "label": "BOSS DAMAGE",
+      "value": 2450
+    },
+    {
+      "label": "FLARE DODGES",
+      "value": 1520
+    },
+    {
+      "label": "ORBIT HARVESTS",
+      "value": 700
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "01-cover.jpg",
+      "label": "cover",
+      "note": "Live play: EMBER slingshots NEREUS, SLINGSHOT! x12, THE VOID KING pulls.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "0dbde3f4f67980fe511edf2fcdf94d4cafb59a2f5b424b7bdcf80520530c2c04",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    },
+    {
+      "file": "02-pick.jpg",
+      "label": "pick",
+      "note": "WAVE CLEAR — PICK 1 OF 3: WIDER WELL / +1 WELL CHARGE / STRONGER HULL.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "361733599b559caee07ff848b528fa16ef9edf2c22e7c5f772b9b6ed0e300182",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    },
+    {
+      "file": "03-gameover.jpg",
+      "label": "gameover",
+      "note": "GAME OVER — THE PLANET TOOK EMBER. Final score 29870, 7-line ledger, boss alive.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1ea1b8c82d73b20f9a9adf10fc2abeaf7d8b8006b1d01c0f3d1c00e012326dcc",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    },
+    {
+      "file": "04-well.jpg",
+      "label": "well",
+      "note": "GRAVITY WELL moment: the well crushes rocks while EMBER keeps clear of its core.",
+      "width": 1280,
+      "height": 720,
+      "sha256": "a221f81877579bb87ae1aebc8551085d05ccf1161dc08aa46c6bcbdf75a3236f",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    }
+  ]
+}

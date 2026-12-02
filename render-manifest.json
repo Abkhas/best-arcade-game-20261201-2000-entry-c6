@@ -1,0 +1,97 @@
+{
+  "seed": 1583573103,
+  "shots": [
+    {
+      "file": "01-cover.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 108871,
+      "sha256": "0dbde3f4f67980fe511edf2fcdf94d4cafb59a2f5b424b7bdcf80520530c2c04",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    },
+    {
+      "file": "02-pick.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 94418,
+      "sha256": "361733599b559caee07ff848b528fa16ef9edf2c22e7c5f772b9b6ed0e300182",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    },
+    {
+      "file": "03-gameover.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 78554,
+      "sha256": "1ea1b8c82d73b20f9a9adf10fc2abeaf7d8b8006b1d01c0f3d1c00e012326dcc",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    },
+    {
+      "file": "04-well.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 117673,
+      "sha256": "a221f81877579bb87ae1aebc8551085d05ccf1161dc08aa46c6bcbdf75a3236f",
+      "saveState": {
+        "wave": 3,
+        "waveName": "THE KING",
+        "score": 29870,
+        "best": 32540,
+        "runs": 38,
+        "lives": 4,
+        "shards": 29,
+        "hull": 74,
+        "wellCharges": 2,
+        "wellMax": 3,
+        "multiplier": 12,
+        "bossHp": 2,
+        "bossHpMax": 5,
+        "timerText": "0:44"
+      }
+    }
+  ]
+}

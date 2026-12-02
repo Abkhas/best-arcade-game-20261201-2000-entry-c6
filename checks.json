@@ -1,0 +1,47 @@
+{
+  "result": "8/8 PASS",
+  "passed": 8,
+  "total": 8,
+  "checks": [
+    {
+      "name": "main.ts is the authored root entry (header, named constants, helper, dossier copy)",
+      "pass": true,
+      "detail": "main.ts authored lines present"
+    },
+    {
+      "name": "source split into single-job modules and bundled",
+      "pass": true,
+      "detail": "10 modules, bundle 31694 B"
+    },
+    {
+      "name": "exactly four screenshots, each <= 256 KiB at 1280x720",
+      "pass": true,
+      "detail": "01-cover.jpg, 02-pick.jpg, 03-gameover.jpg, 04-well.jpg"
+    },
+    {
+      "name": "cover render is byte-identical across two independent fixed-seed renders",
+      "pass": true,
+      "detail": "cover sha 0dbde3f4f679"
+    },
+    {
+      "name": "dossier + all four shots share one save state",
+      "pass": true,
+      "detail": "score 29870 wave 3"
+    },
+    {
+      "name": "seven-line run ledger sums exactly to the score",
+      "pass": true,
+      "detail": "ledger 29870 = score 29870"
+    },
+    {
+      "name": "nine named waves, boss state machine, x16 cap, WELL interlock, cover rule and game-over lines present",
+      "pass": true,
+      "detail": "9 waves, boss PULL/SPIN/DEVOUR, WELL interlock"
+    },
+    {
+      "name": "dossier + manifest cover all four shots at 1280x720 and the page loads the bundle",
+      "pass": true,
+      "detail": "dossier + manifest + index.html + bundle"
+    }
+  ]
+}
